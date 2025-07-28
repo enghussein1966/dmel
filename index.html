@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical AI: Logistic Regression Explained</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjs@11.8.0/lib/browser/math.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🧬 Medical AI: Logistic Regression</h1>
+            <p class="subtitle">In-Depth Explanation for Healthcare Applications</p>
+        </header>
+
+        <nav class="navigation">
+            <button class="nav-btn active" data-section="overview">📋 Overview</button>
+            <button class="nav-btn" data-section="mathematics">📐 Mathematics</button>
+            <button class="nav-btn" data-section="applications">🏥 Applications</button>
+            <button class="nav-btn" data-section="interactive">🎯 Interactive Demo</button>
+            <button class="nav-btn" data-section="evaluation">📊 Evaluation</button>
+        </nav>
+
+        <main class="content">
+            <!-- Overview Section -->
+            <section id="overview" class="section active">
+                <h2>📋 What is Logistic Regression?</h2>
+                <div class="definition-card">
+                    <p><strong>Logistic Regression</strong> is a supervised machine learning algorithm used for binary classification problems in medical AI. It models the probability of a particular medical condition existing, such as whether a patient has diabetes, heart disease, or cancer.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3>🎯 Binary Classification</h3>
+                        <p>Outputs yes/no, 1/0, or positive/negative predictions</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>📊 Probability Output</h3>
+                        <p>Provides probability scores between 0 and 1</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>🔍 Interpretable</h3>
+                        <p>Easy to understand feature importance and coefficients</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>⚡ Fast Training</h3>
+                        <p>Efficient with smaller medical datasets</p>
+                    </div>
+                </div>
+
+                <h3>🏥 Medical Applications</h3>
+                <div class="applications-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Medical Use Case</th>
+                                <th>Description</th>
+                                <th>Key Features</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Heart Attack Prediction</td>
+                                <td>Classifies patients as high-risk or low-risk</td>
+                                <td>Blood pressure, cholesterol, age, smoking</td>
+                            </tr>
+                            <tr>
+                                <td>Diabetes Risk Assessment</td>
+                                <td>Estimates probability of diabetes</td>
+                                <td>Glucose levels, BMI, age, family history</td>
+                            </tr>
+                            <tr>
+                                <td>Cancer Screening</td>
+                                <td>Early detection based on biomarkers</td>
+                                <td>PSA levels, tumor markers, genetic factors</td>
+                            </tr>
+                            <tr>
+                                <td>Stroke Prediction</td>
+                                <td>Risk assessment for stroke</td>
+                                <td>Blood pressure, age, smoking, atrial fibrillation</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Mathematics Section -->
+            <section id="mathematics" class="section">
+                <h2>📐 Mathematical Foundation</h2>
+                
+                <div class="math-explanation">
+                    <h3>The Sigmoid Function</h3>
+                    <p>Unlike Linear Regression, Logistic Regression uses the sigmoid function to output probabilities between 0 and 1:</p>
+                    
+                    <div class="formula-card">
+                        <h4>Logistic Function:</h4>
+                        <div class="formula">
+                            P(y=1|x) = 1 / (1 + e^(-(β₀ + β₁x₁ + β₂x₂ + ... + βₙxₙ)))
+                        </div>
+                    </div>
+
+                    <div class="parameters-explanation">
+                        <h4>Parameters:</h4>
+                        <ul>
+                            <li><strong>x₁, x₂, ..., xₙ</strong> = Patient features (glucose, age, BMI, etc.)</li>
+                            <li><strong>β₀</strong> = Bias term (intercept)</li>
+                            <li><strong>βᵢ</strong> = Coefficients learned during training</li>
+                            <li><strong>P(y=1)</strong> = Probability of positive diagnosis</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="sigmoid-visualization">
+                    <h3>Sigmoid Function Visualization</h3>
+                    <canvas id="sigmoidChart" width="600" height="300"></canvas>
+                </div>
+
+                <div class="odds-explanation">
+                    <h3>Odds and Log-Odds</h3>
+                    <p>Logistic Regression works with odds ratios, which are more interpretable in medical contexts:</p>
+                    <div class="formula-card">
+                        <div class="formula">
+                            log(odds) = β₀ + β₁x₁ + β₂x₂ + ... + βₙxₙ
+                        </div>
+                    </div>
+                    <p>This means each unit increase in a feature multiplies the odds by e^βᵢ</p>
+                </div>
+            </section>
+
+            <!-- Applications Section -->
+            <section id="applications" class="section">
+                <h2>🏥 Medical Applications in Detail</h2>
+
+                <div class="application-cards">
+                    <div class="app-card">
+                        <h3>🫀 Heart Disease Prediction</h3>
+                        <div class="feature-list">
+                            <h4>Key Features:</h4>
+                            <ul>
+                                <li>Age</li>
+                                <li>Blood Pressure</li>
+                                <li>Cholesterol Levels</li>
+                                <li>Smoking Status</li>
+                                <li>Diabetes History</li>
+                                <li>Family History</li>
+                            </ul>
+                        </div>
+                        <div class="interpretation">
+                            <h4>Medical Interpretation:</h4>
+                            <p>A coefficient of 0.5 for age means each year increases the log-odds of heart disease by 0.5, or multiplies the odds by e^0.5 ≈ 1.65.</p>
+                        </div>
+                    </div>
+
+                    <div class="app-card">
+                        <h3>🩸 Diabetes Risk Assessment</h3>
+                        <div class="feature-list">
+                            <h4>Key Features:</h4>
+                            <ul>
+                                <li>Glucose Level</li>
+                                <li>BMI</li>
+                                <li>Age</li>
+                                <li>Blood Pressure</li>
+                                <li>Family History</li>
+                                <li>Physical Activity</li>
+                            </ul>
+                        </div>
+                        <div class="interpretation">
+                            <h4>Medical Interpretation:</h4>
+                            <p>High glucose levels (e.g., >140 mg/dL) significantly increase diabetes risk. The model can quantify this relationship precisely.</p>
+                        </div>
+                    </div>
+
+                    <div class="app-card">
+                        <h3>🧬 Cancer Screening</h3>
+                        <div class="feature-list">
+                            <h4>Key Features:</h4>
+                            <ul>
+                                <li>Age</li>
+                                <li>Biomarker Levels</li>
+                                <li>Family History</li>
+                                <li>Lifestyle Factors</li>
+                                <li>Previous Screenings</li>
+                                <li>Genetic Markers</li>
+                            </ul>
+                        </div>
+                        <div class="interpretation">
+                            <h4>Medical Interpretation:</h4>
+                            <p>Early detection models balance sensitivity (catching all cases) with specificity (avoiding false alarms).</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Interactive Demo Section -->
+            <section id="interactive" class="section">
+                <h2>🎯 Interactive Medical Demo</h2>
+                
+                <div class="demo-container">
+                    <div class="patient-form">
+                        <h3>Patient Data Input</h3>
+                        <form id="patientForm">
+                            <div class="form-group">
+                                <label for="age">Age:</label>
+                                <input type="number" id="age" value="55" min="18" max="100">
+                            </div>
+                            <div class="form-group">
+                                <label for="glucose">Glucose Level (mg/dL):</label>
+                                <input type="number" id="glucose" value="180" min="70" max="400">
+                            </div>
+                            <div class="form-group">
+                                <label for="bmi">BMI:</label>
+                                <input type="number" id="bmi" value="28" min="15" max="50" step="0.1">
+                            </div>
+                            <div class="form-group">
+                                <label for="bp">Blood Pressure (systolic):</label>
+                                <input type="number" id="bp" value="145" min="90" max="200">
+                            </div>
+                            <div class="form-group">
+                                <label for="smoking">Smoking Status:</label>
+                                <select id="smoking">
+                                    <option value="0">Non-smoker</option>
+                                    <option value="1">Smoker</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="family">Family History:</label>
+                                <select id="family">
+                                    <option value="0">No family history</option>
+                                    <option value="1">Family history</option>
+                                </select>
+                            </div>
+                            <button type="button" id="predictBtn" class="predict-btn">🔬 Predict Diabetes Risk</button>
+                        </form>
+                    </div>
+
+                    <div class="prediction-results">
+                        <h3>Prediction Results</h3>
+                        <div id="predictionOutput" class="prediction-card">
+                            <div class="probability-display">
+                                <span id="probabilityValue">--</span>
+                                <span class="probability-label">Probability of Diabetes</span>
+                            </div>
+                            <div id="riskLevel" class="risk-level">
+                                <span class="risk-label">Risk Level: </span>
+                                <span id="riskText">--</span>
+                            </div>
+                            <div id="recommendation" class="recommendation">
+                                <h4>Medical Recommendation:</h4>
+                                <p id="recommendationText">Enter patient data to get prediction</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="coefficients-explanation">
+                    <h3>Model Coefficients (Interpretation)</h3>
+                    <div class="coefficients-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Feature</th>
+                                    <th>Coefficient</th>
+                                    <th>Odds Ratio</th>
+                                    <th>Medical Impact</th>
+                                </tr>
+                            </thead>
+                            <tbody id="coefficientsTable">
+                                <tr>
+                                    <td>Age</td>
+                                    <td>0.05</td>
+                                    <td>1.05</td>
+                                    <td>Each year increases risk by 5%</td>
+                                </tr>
+                                <tr>
+                                    <td>Glucose</td>
+                                    <td>0.02</td>
+                                    <td>1.02</td>
+                                    <td>Each mg/dL increases risk by 2%</td>
+                                </tr>
+                                <tr>
+                                    <td>BMI</td>
+                                    <td>0.08</td>
+                                    <td>1.08</td>
+                                    <td>Each BMI unit increases risk by 8%</td>
+                                </tr>
+                                <tr>
+                                    <td>Blood Pressure</td>
+                                    <td>0.01</td>
+                                    <td>1.01</td>
+                                    <td>Each mmHg increases risk by 1%</td>
+                                </tr>
+                                <tr>
+                                    <td>Smoking</td>
+                                    <td>0.5</td>
+                                    <td>1.65</td>
+                                    <td>Smoking increases risk by 65%</td>
+                                </tr>
+                                <tr>
+                                    <td>Family History</td>
+                                    <td>0.8</td>
+                                    <td>2.23</td>
+                                    <td>Family history doubles risk</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Evaluation Section -->
+            <section id="evaluation" class="section">
+                <h2>📊 Model Evaluation in Medicine</h2>
+
+                <div class="evaluation-metrics">
+                    <h3>Key Medical Metrics</h3>
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <h4>🎯 Accuracy</h4>
+                            <p>Overall correct predictions</p>
+                            <div class="metric-value" id="accuracy">85.2%</div>
+                        </div>
+                        <div class="metric-card">
+                            <h4>🔍 Precision</h4>
+                            <p>True positives / (True + False positives)</p>
+                            <div class="metric-value" id="precision">82.1%</div>
+                        </div>
+                        <div class="metric-card">
+                            <h4>📈 Recall (Sensitivity)</h4>
+                            <p>True positives / (True positives + False negatives)</p>
+                            <div class="metric-value" id="recall">88.7%</div>
+                        </div>
+                        <div class="metric-card">
+                            <h4>🛡️ Specificity</h4>
+                            <p>True negatives / (True negatives + False positives)</p>
+                            <div class="metric-value" id="specificity">81.3%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roc-curve">
+                    <h3>ROC Curve Analysis</h3>
+                    <canvas id="rocChart" width="600" height="400"></canvas>
+                    <div class="auc-info">
+                        <p><strong>AUC-ROC:</strong> <span id="aucValue">0.89</span></p>
+                        <p>This indicates excellent discriminative ability (0.9+ is excellent, 0.8-0.9 is good)</p>
+                    </div>
+                </div>
+
+                <div class="medical-considerations">
+                    <h3>🏥 Medical Considerations</h3>
+                    <div class="considerations-grid">
+                        <div class="consideration-card">
+                            <h4>⚠️ False Negatives</h4>
+                            <p>Missing a sick patient is often more serious than false alarms. High recall is crucial.</p>
+                        </div>
+                        <div class="consideration-card">
+                            <h4>💰 Cost-Benefit</h4>
+                            <p>Consider the cost of false positives vs. false negatives in your specific medical context.</p>
+                        </div>
+                        <div class="consideration-card">
+                            <h4>📊 Population Differences</h4>
+                            <p>Models trained on one population may not generalize to others. Validate on your target population.</p>
+                        </div>
+                        <div class="consideration-card">
+                            <h4>⏰ Temporal Changes</h4>
+                            <p>Medical knowledge and practices evolve. Models need regular updates and validation.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>🧬 Medical AI: Logistic Regression Explanation System</p>
+            <p>Built for healthcare professionals and AI researchers</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 

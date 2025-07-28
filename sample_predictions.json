@@ -1,0 +1,402 @@
+[
+  {
+    "age": 50,
+    "glucose": 98.0,
+    "bmi": 39.8,
+    "blood_pressure": 161.2,
+    "smoking": false,
+    "family_history": false
+  },
+  {
+    "age": 30,
+    "glucose": 97.0,
+    "bmi": 23.7,
+    "blood_pressure": 157.9,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 73,
+    "glucose": 154.8,
+    "bmi": 24.9,
+    "blood_pressure": 102.2,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 34,
+    "glucose": 201.4,
+    "bmi": 25.5,
+    "blood_pressure": 117.5,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 57,
+    "glucose": 170.0,
+    "bmi": 29.8,
+    "blood_pressure": 154.9,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 28,
+    "glucose": 140.8,
+    "bmi": 34.9,
+    "blood_pressure": 159.9,
+    "smoking": true,
+    "family_history": true
+  },
+  {
+    "age": 67,
+    "glucose": 191.3,
+    "bmi": 34.7,
+    "blood_pressure": 106.7,
+    "smoking": true,
+    "family_history": false
+  },
+  {
+    "age": 49,
+    "glucose": 180.9,
+    "bmi": 25.4,
+    "blood_pressure": 126.4,
+    "smoking": true,
+    "family_history": false
+  },
+  {
+    "age": 64,
+    "glucose": 229.9,
+    "bmi": 35.4,
+    "blood_pressure": 124.4,
+    "smoking": true,
+    "family_history": false
+  },
+  {
+    "age": 61,
+    "glucose": 205.1,
+    "bmi": 20.8,
+    "blood_pressure": 164.8,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 66,
+    "glucose": 203.5,
+    "bmi": 25.6,
+    "blood_pressure": 122.0,
+    "smoking": true,
+    "family_history": true
+  },
+  {
+    "age": 39,
+    "glucose": 162.1,
+    "bmi": 19.9,
+    "blood_pressure": 116.6,
+    "smoking": true,
+    "family_history": false
+  },
+  {
+    "age": 30,
+    "glucose": 209.0,
+    "bmi": 27.4,
+    "blood_pressure": 136.6,
+    "smoking": false,
+    "family_history": false
+  },
+  {
+    "age": 69,
+    "glucose": 92.4,
+    "bmi": 23.7,
+    "blood_pressure": 134.2,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 39,
+    "glucose": 117.5,
+    "bmi": 37.4,
+    "blood_pressure": 117.9,
+    "smoking": true,
+    "family_history": true
+  },
+  {
+    "age": 32,
+    "glucose": 180.3,
+    "bmi": 36.9,
+    "blood_pressure": 159.1,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 61,
+    "glucose": 235.5,
+    "bmi": 32.5,
+    "blood_pressure": 153.1,
+    "smoking": true,
+    "family_history": true
+  },
+  {
+    "age": 52,
+    "glucose": 94.8,
+    "bmi": 24.7,
+    "blood_pressure": 106.0,
+    "smoking": false,
+    "family_history": false
+  },
+  {
+    "age": 64,
+    "glucose": 112.2,
+    "bmi": 35.1,
+    "blood_pressure": 171.6,
+    "smoking": false,
+    "family_history": false
+  },
+  {
+    "age": 48,
+    "glucose": 128.6,
+    "bmi": 24.7,
+    "blood_pressure": 179.9,
+    "smoking": false,
+    "family_history": false
+  },
+  {
+    "age": 48,
+    "glucose": 139.2,
+    "bmi": 27.3,
+    "blood_pressure": 142.9,
+    "smoking": false,
+    "family_history": false
+  },
+  {
+    "age": 65,
+    "glucose": 174.9,
+    "bmi": 27.6,
+    "blood_pressure": 157.7,
+    "smoking": true,
+    "family_history": true
+  },
+  {
+    "age": 35,
+    "glucose": 165.3,
+    "bmi": 32.7,
+    "blood_pressure": 172.1,
+    "smoking": false,
+    "family_history": false
+  },
+  {
+    "age": 31,
+    "glucose": 189.5,
+    "bmi": 37.9,
+    "blood_pressure": 129.2,
+    "smoking": true,
+    "family_history": false
+  },
+  {
+    "age": 75,
+    "glucose": 98.9,
+    "bmi": 36.9,
+    "blood_pressure": 162.1,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 54,
+    "glucose": 169.4,
+    "bmi": 33.0,
+    "blood_pressure": 152.7,
+    "smoking": true,
+    "family_history": true
+  },
+  {
+    "age": 46,
+    "glucose": 243.8,
+    "bmi": 39.9,
+    "blood_pressure": 119.8,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 45,
+    "glucose": 82.4,
+    "bmi": 19.2,
+    "blood_pressure": 116.2,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 50,
+    "glucose": 114.7,
+    "bmi": 18.2,
+    "blood_pressure": 136.1,
+    "smoking": true,
+    "family_history": true
+  },
+  {
+    "age": 55,
+    "glucose": 155.2,
+    "bmi": 30.6,
+    "blood_pressure": 129.3,
+    "smoking": true,
+    "family_history": false
+  },
+  {
+    "age": 34,
+    "glucose": 103.6,
+    "bmi": 26.3,
+    "blood_pressure": 151.1,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 64,
+    "glucose": 98.7,
+    "bmi": 26.3,
+    "blood_pressure": 107.9,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 42,
+    "glucose": 148.0,
+    "bmi": 38.8,
+    "blood_pressure": 178.1,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 33,
+    "glucose": 86.3,
+    "bmi": 21.3,
+    "blood_pressure": 172.2,
+    "smoking": true,
+    "family_history": true
+  },
+  {
+    "age": 56,
+    "glucose": 114.6,
+    "bmi": 32.2,
+    "blood_pressure": 160.7,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 45,
+    "glucose": 98.7,
+    "bmi": 29.1,
+    "blood_pressure": 119.9,
+    "smoking": true,
+    "family_history": false
+  },
+  {
+    "age": 40,
+    "glucose": 155.6,
+    "bmi": 23.2,
+    "blood_pressure": 142.8,
+    "smoking": true,
+    "family_history": true
+  },
+  {
+    "age": 49,
+    "glucose": 195.2,
+    "bmi": 37.3,
+    "blood_pressure": 115.5,
+    "smoking": true,
+    "family_history": true
+  },
+  {
+    "age": 64,
+    "glucose": 216.8,
+    "bmi": 31.9,
+    "blood_pressure": 136.2,
+    "smoking": true,
+    "family_history": true
+  },
+  {
+    "age": 52,
+    "glucose": 190.4,
+    "bmi": 29.7,
+    "blood_pressure": 122.6,
+    "smoking": true,
+    "family_history": true
+  },
+  {
+    "age": 31,
+    "glucose": 236.4,
+    "bmi": 22.2,
+    "blood_pressure": 179.9,
+    "smoking": true,
+    "family_history": false
+  },
+  {
+    "age": 64,
+    "glucose": 232.7,
+    "bmi": 22.7,
+    "blood_pressure": 125.7,
+    "smoking": true,
+    "family_history": true
+  },
+  {
+    "age": 58,
+    "glucose": 208.0,
+    "bmi": 21.5,
+    "blood_pressure": 171.7,
+    "smoking": true,
+    "family_history": false
+  },
+  {
+    "age": 36,
+    "glucose": 142.6,
+    "bmi": 24.5,
+    "blood_pressure": 104.5,
+    "smoking": false,
+    "family_history": false
+  },
+  {
+    "age": 38,
+    "glucose": 213.8,
+    "bmi": 21.1,
+    "blood_pressure": 137.8,
+    "smoking": false,
+    "family_history": false
+  },
+  {
+    "age": 32,
+    "glucose": 165.5,
+    "bmi": 28.6,
+    "blood_pressure": 156.6,
+    "smoking": false,
+    "family_history": true
+  },
+  {
+    "age": 72,
+    "glucose": 208.5,
+    "bmi": 24.3,
+    "blood_pressure": 159.4,
+    "smoking": false,
+    "family_history": false
+  },
+  {
+    "age": 40,
+    "glucose": 196.6,
+    "bmi": 37.4,
+    "blood_pressure": 171.0,
+    "smoking": true,
+    "family_history": false
+  },
+  {
+    "age": 70,
+    "glucose": 108.9,
+    "bmi": 35.1,
+    "blood_pressure": 106.2,
+    "smoking": true,
+    "family_history": false
+  },
+  {
+    "age": 39,
+    "glucose": 153.5,
+    "bmi": 20.8,
+    "blood_pressure": 104.9,
+    "smoking": false,
+    "family_history": false
+  }
+]
